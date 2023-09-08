@@ -6,5 +6,5 @@ Supra WordSync SCSI|Yes|Unknown|AMAB6||March 2023
 GottaGoFastRAM2000|Yes|Unknown|Unknown||March 2023
 A2091A SCSI|Yes|Rev 4.0 Modified|7.0||March 2023
 
-*If the hardware or ROM revision cannot be determined, mark as "Unknown"
+*If the hardware or ROM revision cannot be determined, mark as "Unknown"  
 **Include interesting observations or hardware/software settings that optimize the device.
